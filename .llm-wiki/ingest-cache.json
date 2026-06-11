@@ -1,0 +1,77 @@
+{
+  "entries": {
+    "Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf": {
+      "hash": "0e01d77bfae6ed8e2b889da76ae8853e851ffb0cab0ca7bce0f4ff7d193e2469",
+      "timestamp": 1781152234003,
+      "filesWritten": [
+        "wiki/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.md",
+        "wiki/entities/can.md",
+        "wiki/entities/automotive-vehicle-ethernet.md",
+        "wiki/entities/dsrc.md",
+        "wiki/entities/c-v2x.md",
+        "wiki/entities/obd-ii.md",
+        "wiki/concepts/intrusion-detection-system.md",
+        "wiki/concepts/intrusion-prevention-system.md",
+        "wiki/concepts/collaborative-ids.md",
+        "wiki/concepts/moving-target-defense.md",
+        "wiki/concepts/can-ids-taxonomy.md",
+        "wiki/concepts/mutual-authentication-based-ips.md",
+        "wiki/concepts/blockchain-based-ips.md",
+        "wiki/concepts/extended-attack-chain.md",
+        "wiki/index.md",
+        "wiki/log.md",
+        "wiki/overview.md"
+      ]
+    },
+    "Vehicle‑to‑Everything Communication in Intelligent Connected.pdf": {
+      "hash": "f6bd98f2ded135eebbdd5d9c67101ff20f7114490b64ee597ea37ae2a5b53c11",
+      "timestamp": 1781152620839,
+      "filesWritten": [
+        "wiki/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.md",
+        "wiki/entities/intelligent-connected-vehicles.md",
+        "wiki/entities/intelligent-transportation-system.md",
+        "wiki/entities/road-side-unit.md",
+        "wiki/entities/multi-access-edge-computing.md",
+        "wiki/entities/internet-of-vehicles.md",
+        "wiki/entities/opencda.md",
+        "wiki/concepts/v2x-communication.md",
+        "wiki/concepts/v2x-taxonomy.md",
+        "wiki/concepts/pre-communication.md",
+        "wiki/concepts/during-communication.md",
+        "wiki/concepts/post-communication.md",
+        "wiki/concepts/scenario-analysis.md",
+        "wiki/concepts/single-view-dataset.md",
+        "wiki/concepts/multi-view-dataset.md",
+        "wiki/concepts/v2x-validation.md",
+        "wiki/concepts/dataset-enhancement.md",
+        "wiki/concepts/communication-efficiency.md",
+        "wiki/concepts/communication-security.md",
+        "wiki/concepts/real-world-driving-scenarios.md",
+        "wiki/concepts/over-specialized-solutions.md",
+        "wiki/index.md",
+        "wiki/log.md",
+        "wiki/overview.md"
+      ]
+    },
+    "RESEARCH_SUMMARY_2026-06-11.md": {
+      "hash": "15a2340bf7e3cb2d8de336e0dbf2826aaa227528b77f0ab53f2ecbb530730509",
+      "timestamp": 1781152860073,
+      "filesWritten": [
+        "wiki/sources/RESEARCH_SUMMARY_2026-06-11.md",
+        "wiki/entities/aodv.md",
+        "wiki/entities/omnetpp.md",
+        "wiki/concepts/offline-teacher-policy-distillation.md",
+        "wiki/concepts/threshold-collapse.md",
+        "wiki/concepts/route-churn.md",
+        "wiki/concepts/control-overhead.md",
+        "wiki/methodology/aodv-threshold-policy-learning.md",
+        "wiki/synthesis/stability-through-suppression.md",
+        "wiki/findings/offline-distillation-not-online-optimization.md",
+        "wiki/findings/scenario-8-train-d-collapse-improved-pdr.md",
+        "wiki/index.md",
+        "wiki/log.md",
+        "wiki/overview.md"
+      ]
+    }
+  }
+}

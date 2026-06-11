@@ -1,0 +1,657 @@
+[
+  {
+    "type": "suggestion",
+    "title": "협력형 차량 IDS/IPS 통합 벤치마크와 공개 데이터셋 검증",
+    "description": "위키의 핵심 가설이 협력형 탐지와 예방의 필요성에 기대고 있지만, 이를 뒷받침할 공개 데이터셋과 공통 평가 프레임이 아직 정리되지 않았다. 이 공백은 현재 위키의 여러 주장과 질의를 직접 연결하는 최우선 후속 연구 과제다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/concepts/차량-ids-데이터셋.md",
+      "wiki/concepts/다단계-공격-사슬용-협력형-ids-ips.md",
+      "wiki/queries/차량-내부와-외부를-함께-평가하는-통합-벤치마크가-존재하는가.md"
+    ],
+    "searchQueries": [
+      "vehicular IDS collaborative dataset CAN V2X benchmark",
+      "in-vehicle and inter-vehicle intrusion detection dataset benchmark",
+      "automotive cybersecurity dataset CAN Ethernet V2X joint evaluation"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-1",
+    "resolved": false,
+    "createdAt": 1781150781325
+  },
+  {
+    "type": "suggestion",
+    "title": "차량 외부망 IDS의 차량 특화성 대 범용 데이터셋 의존성 비교",
+    "description": "현재 위키는 외부망 IDS 연구가 차량 맥락을 다루면서도 `NSL-KDD`, `CIC-IDS` 같은 범용 데이터셋과 기법에 크게 의존한다는 긴장을 제시하지만, 그 전이 가능성과 한계를 별도로 분석한 페이지가 없다. 이 비교는 외부망 성능 주장 해석의 기준이 된다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/concepts/차량-ids-데이터셋.md",
+      "wiki/entities/씨브이투엑스.md",
+      "wiki/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.md"
+    ],
+    "searchQueries": [
+      "vehicular IDS generic dataset transferability NSL-KDD CIC-IDS",
+      "V2X intrusion detection dataset domain adaptation survey",
+      "automotive network intrusion detection real vehicle dataset vs generic dataset"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-2",
+    "resolved": false,
+    "createdAt": 1781150781325
+  },
+  {
+    "type": "missing-page",
+    "title": "차량 환경에서 CAN과 차량용 이더넷을 함께 평가하는 통합 내부망 보안",
+    "description": "현재 위키는 `캔 버스`와 `차량용 이더넷`을 각각 다루지만, 두 내부망을 함께 평가하거나 공격 사슬 관점에서 연결하는 전용 페이지가 없다. 내부망 통합 보안은 협력형 IDS/IPS 논의를 실질화하는 중간 단계라서 별도 정리가 가치가 크다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/entities/캔-버스.md",
+      "wiki/entities/차량용-이더넷.md",
+      "wiki/concepts/차량형-ids-ips-분류체계.md"
+    ],
+    "searchQueries": [
+      "CAN and automotive Ethernet joint intrusion detection benchmark",
+      "in-vehicle network security CAN Ethernet integrated IDS",
+      "automotive Ethernet CAN combined attack detection dataset"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-3",
+    "resolved": true,
+    "createdAt": 1781150781325,
+    "resolvedAction": "auto-resolved"
+  },
+  {
+    "type": "suggestion",
+    "title": "PKI 기반과 블록체인 기반 상호 인증의 실환경 비교 기준 정교화",
+    "description": "이미 질의 페이지는 존재하지만, 비교 축이 아직 고수준이다. 차량 밀도, 이동성, 연결 단절, 지연 한계, 운영 복잡도, 실패 복구를 포함한 표준화된 비교 프레임으로 확장해야 위키의 예방 기법 논의가 실질적 판단 도구가 된다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/queries/차량-환경에서-pki와-블록체인-기반-상호-인증을-어떻게-비교할-것인가.md",
+      "wiki/entities/공개키-기반구조.md",
+      "wiki/concepts/블록체인-기반-침입-방지.md"
+    ],
+    "searchQueries": [
+      "vehicular network PKI vs blockchain authentication performance comparison",
+      "V2X mutual authentication latency overhead blockchain PKI survey",
+      "automotive authentication benchmark PKI blockchain scalability delay"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-4",
+    "resolved": false,
+    "createdAt": 1781150781325
+  },
+  {
+    "type": "suggestion",
+    "title": "IDS/IPS의 오탐 차단이 차량 기능 안전과 실시간성에 미치는 비용",
+    "description": "위키는 예방의 필요성을 잘 정리했지만, 오탐으로 정상 제어 메시지를 차단했을 때의 안전 비용과 실시간성 손실은 아직 독립 주제로 다뤄지지 않았다. 이는 성능 수치보다 실제 배치 가능성을 가르는 판단 기준이다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/entities/침입-방지-시스템.md",
+      "wiki/entities/침입-탐지-시스템.md",
+      "wiki/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.md"
+    ],
+    "searchQueries": [
+      "automotive IDS false positive functional safety real-time constraints",
+      "in-vehicle IPS latency safety impact CAN Ethernet",
+      "vehicular intrusion prevention false positives safety-critical systems"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-5",
+    "resolved": false,
+    "createdAt": 1781150781325
+  },
+  {
+    "type": "missing-page",
+    "title": "주요 V2X 데이터셋 페이지 확장 필요",
+    "description": "문헌에서 OPV2V, V2X-Sim, V2X-Seq, Waymo 계열이 다중 시점 협력 지각과 평가 지표 논의의 핵심 사례로 반복된다. 현재 위키에는 데어 브이투엑스만 개별 페이지로 반영되어 있어 데이터셋 비교 축이 충분히 분화되지 않았다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/entities/오피브이투브이.md",
+      "wiki/entities/브이투엑스-심.md",
+      "wiki/entities/브이투엑스-시퀀스.md"
+    ],
+    "searchQueries": [
+      "OPV2V dataset cooperative perception benchmark",
+      "V2X-Sim dataset communication cost perception",
+      "V2X-Seq sequential V2X tracking prediction dataset"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-6",
+    "resolved": false,
+    "createdAt": 1781151245233
+  },
+  {
+    "type": "missing-page",
+    "title": "주요 협력 지각 V2X 데이터셋 개별 페이지 보강",
+    "description": "문헌이 OPV2V, V2X-Sim, V2X-Seq, Waymo 계열을 데이터셋 계보와 평가 축의 핵심 사례로 반복 인용하지만, 현재 위키에는 데어 브이투엑스만 개별 페이지가 있다. 데이터셋 일반화 한계와 통신 비용 비교를 하려면 나머지 대표 데이터셋도 분리 정리할 가치가 크다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/index.md",
+      "wiki/concepts/다중-시점-브이투엑스-데이터셋.md"
+    ],
+    "searchQueries": [
+      "OPV2V dataset cooperative perception benchmark",
+      "V2X-Sim dataset communication cost cooperative perception",
+      "V2X-Seq dataset sequential V2X tracking prediction"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-7",
+    "resolved": true,
+    "createdAt": 1781151245233,
+    "resolvedAction": "auto-resolved"
+  },
+  {
+    "type": "suggestion",
+    "title": "통합 벤치마크 존재 여부와 범위 정리",
+    "description": "현재 위키의 핵심 질의인 내부망-외부망 통합 평가와, 이번 문헌의 통신 3단계 통합 평가 요구가 직접 맞물린다. 공개 벤치마크가 실제로 존재하는지, 존재한다면 보안·협력 지각·통신 비용 중 어디까지 함께 다루는지 정리하면 위키의 연구 질문이 훨씬 선명해진다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/queries/차량-내부와-외부를-함께-평가하는-통합-벤치마크가-존재하는가.md",
+      "wiki/concepts/브이투엑스-검증-방법론.md"
+    ],
+    "searchQueries": [
+      "V2X integrated benchmark security cooperative perception dataset",
+      "vehicle in-vehicle inter-vehicle joint benchmark IDS V2X",
+      "cooperative perception communication cost security benchmark automotive"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-8",
+    "resolved": false,
+    "createdAt": 1781151245233
+  },
+  {
+    "type": "suggestion",
+    "title": "PKI 대 블록체인 상호 인증의 실환경 비교 기준 구체화",
+    "description": "현재 위키에는 PKI와 블록체인 기반 상호 인증을 비교하려는 질의가 있지만, 이번 문헌은 지연, 자원 제약, QoS, 외부망 보안이라는 운영 맥락을 추가한다. 인증 강도만이 아니라 지연, 확장성, 배치 비용, 오프라인 복원력까지 포함한 비교 프레임을 만들면 질의 페이지의 연구 가치가 높아진다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/queries/차량-환경에서-pki와-블록체인-기반-상호-인증을-어떻게-비교할-것인가.md",
+      "wiki/entities/공개키-기반구조.md",
+      "wiki/concepts/블록체인-기반-침입-방지.md"
+    ],
+    "searchQueries": [
+      "vehicular PKI vs blockchain mutual authentication latency scalability",
+      "V2X authentication PKI blockchain comparison survey",
+      "C-V2X mutual authentication blockchain PKI performance overhead"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-9",
+    "resolved": false,
+    "createdAt": 1781151245233
+  },
+  {
+    "type": "contradiction",
+    "title": "실제 대표성 확대와 재현 가능한 평가의 긴장",
+    "description": "문헌은 실제 환경 데이터셋의 필요성을 강하게 강조하지만, 동시에 현실 데이터는 수집 비용과 조건 통제가 어렵고 시뮬레이션은 재현성과 확장성이 높다고 본다. 위키가 앞으로 무엇을 우선할지, 즉 실세계 대표성 중심으로 갈지 재현 가능한 공통 벤치마크 중심으로 갈지 사용자 판단이 필요하다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/concepts/실세계-주행-시나리오-포괄-데이터셋.md",
+      "wiki/concepts/브이투엑스-검증-방법론.md",
+      "wiki/overview.md"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-10",
+    "resolved": false,
+    "createdAt": 1781151245233
+  },
+  {
+    "type": "missing-page",
+    "title": "Vehicle IDS Dataset Landscape",
+    "description": "공개 데이터셋의 대표성, 실차 기반성, 네트워크별 편중이 이 source 전반의 핵심 공백이다. `CAN`, `Automotive Vehicle Ethernet`, `DSRC/C-V2X`, `WiFi`, `Bluetooth` 데이터셋을 분리 비교하는 전용 페이지가 있어야 이후 IDS 성능 주장과 benchmark 품질을 함께 검증할 수 있다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/concepts/vehicle-ids-dataset-landscape.md",
+      "wiki/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.md"
+    ],
+    "searchQueries": [
+      "vehicular IDS benchmark dataset CAN AVE V2X",
+      "in-vehicle network intrusion detection dataset real vehicle CAN Ethernet",
+      "V2X intrusion detection public dataset DSRC C-V2X WiFi Bluetooth"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-11",
+    "resolved": true,
+    "createdAt": 1781152233990,
+    "resolvedAction": "auto-resolved"
+  },
+  {
+    "type": "suggestion",
+    "title": "Authentication-Centric IPS vs Active Prevention",
+    "description": "현재 `Intrusion Prevention System` 분류는 인증·키 합의·프라이버시 프로토콜과 실제 패킷 차단·ECU 격리·필터링을 함께 묶고 있다. 이 구분을 별도 synthesis로 정리해야 이후 `IPS` 문헌을 해석할 때 개념 혼선을 줄일 수 있다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/synthesis/authentication-centric-ips-vs-active-prevention.md",
+      "wiki/concepts/intrusion-prevention-system.md"
+    ],
+    "searchQueries": [
+      "vehicular intrusion prevention authentication vs active blocking",
+      "V2X intrusion prevention system authentication scheme survey",
+      "in-vehicle IPS packet filtering ECU isolation CAN active defense"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-12",
+    "resolved": false,
+    "createdAt": 1781152233990
+  },
+  {
+    "type": "suggestion",
+    "title": "Collaborative IDS/IPS Architecture and Benchmarks",
+    "description": "`Collaborative IDS`의 필요성은 강하게 주장되지만, 실제 아키텍처, 이벤트 상관 방식, 데이터 공유 범위, 공개 평가 벤치마크는 비어 있다. vehicle-edge-cloud-RSU 분업 구조와 검증 사례를 따로 조사해야 이 위키의 중심 가설을 실증적으로 다룰 수 있다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/concepts/collaborative-ids.md",
+      "wiki/concepts/extended-attack-chain.md"
+    ],
+    "searchQueries": [
+      "collaborative IDS vehicular networks architecture edge cloud RSU",
+      "vehicular collaborative intrusion detection benchmark dataset",
+      "cross-layer vehicular IDS attack chain correlation V2X CAN cloud"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-13",
+    "resolved": false,
+    "createdAt": 1781152233990
+  },
+  {
+    "type": "suggestion",
+    "title": "Automotive Vehicle Ethernet Security Maturity",
+    "description": "source는 `Automotive Vehicle Ethernet`을 중요한 공백으로 지목하지만, 현재 위키에는 CAN 대비 연구 성숙도와 데이터셋·실차 평가 수준을 비교하는 정리가 없다. AVE를 독립 축으로 조사하면 향후 intra-vehicle 보안의 무게중심 변화를 판단하는 데 도움이 된다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf",
+    "affectedPages": [
+      "wiki/entities/automotive-vehicle-ethernet.md",
+      "wiki/concepts/vehicle-ids-dataset-landscape.md"
+    ],
+    "searchQueries": [
+      "automotive ethernet intrusion detection survey dataset",
+      "automotive vehicle ethernet security benchmark IDS",
+      "in-vehicle ethernet IDS real-time evaluation automotive"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-14",
+    "resolved": false,
+    "createdAt": 1781152233990
+  },
+  {
+    "type": "suggestion",
+    "title": "V2X dataset 및 통합 평가 축 확장",
+    "description": "현재 위키는 V2X taxonomy와 dataset 공백까지 확장되었지만, 실제 benchmark와 통합 평가 체계를 다루는 전용 페이지는 아직 없다. 특히 OPV2V, DAIR-V2X, V2X-Sim, V2X-Seq를 비교하는 dataset 비교 페이지나 security와 cooperative perception을 함께 묶는 synthesis가 다음 확장 후보로 적절하다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/comparisons/v2x-datasets.md",
+      "wiki/synthesis/integrated-v2x-evaluation.md"
+    ],
+    "searchQueries": [
+      "OPV2V DAIR-V2X V2X-Sim V2X-Seq benchmark comparison",
+      "cooperative perception security IDS V2X benchmark evaluation",
+      "V2X dataset standardization real-world driving scenarios"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-15",
+    "resolved": false,
+    "createdAt": 1781152620834
+  },
+  {
+    "type": "missing-page",
+    "title": "lte-v2x 페이지 부재",
+    "description": "`lte-v2x`는 본문 요약과 열린 질문에서 `dsrc`, `c-v2x`와 나란히 비교 축으로 반복되지만, 현재 위키에는 전용 페이지가 없다. DSRC/LTE-V2X/C-V2X의 계보와 성능·보안 차이를 정리하지 않으면 이후 비교나 synthesis의 기준점이 약해진다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/entities/c-v2x.md",
+      "wiki/entities/dsrc.md",
+      "wiki/index.md"
+    ],
+    "searchQueries": [
+      "LTE-V2X overview security latency reliability survey",
+      "DSRC LTE-V2X C-V2X comparison vehicular communication",
+      "LTE-V2X authentication IDS vehicular networks"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-16",
+    "resolved": true,
+    "createdAt": 1781152620834,
+    "resolvedAction": "auto-resolved"
+  },
+  {
+    "type": "missing-page",
+    "title": "v2x-dataset 상위 개념 페이지 부재",
+    "description": "문서 분석에서는 `single-view-dataset`, `multi-view-dataset`과 별도로 `v2x-dataset`이 상위 범주로 반복되지만, 실제 위키 페이지는 생성되지 않았다. 이 상위 페이지가 없으면 OPV2V, DAIR-V2X, V2X-Sim, V2X-Seq를 하나의 연구 축으로 연결하기 어렵다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/concepts/single-view-dataset.md",
+      "wiki/concepts/multi-view-dataset.md",
+      "wiki/index.md"
+    ],
+    "searchQueries": [
+      "V2X dataset survey cooperative perception benchmark",
+      "OPV2V DAIR-V2X V2X-Sim V2X-Seq taxonomy",
+      "vehicle-to-everything dataset benchmark review"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-17",
+    "resolved": true,
+    "createdAt": 1781152620834,
+    "resolvedAction": "auto-resolved"
+  },
+  {
+    "type": "suggestion",
+    "title": "QoS 지표 기반 scenario-analysis 보강 필요",
+    "description": "현재 `scenario-analysis`는 Traffic Control, Information Service, ICV Safety and Security, Smart City를 잘 나누지만, 각 시나리오를 구분하는 정량 QoS 지표는 비어 있다. latency, reliability, packet delivery, synchronization accuracy 같은 지표를 시나리오별로 정리하면 위키의 비교 가능성이 크게 높아진다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/concepts/scenario-analysis.md",
+      "wiki/concepts/communication-efficiency.md",
+      "wiki/concepts/v2x-validation.md"
+    ],
+    "searchQueries": [
+      "V2X QoS requirements traffic control safety smart city",
+      "vehicular communication latency reliability scenario requirements",
+      "V2X synchronization packet delivery ratio application scenarios"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-18",
+    "resolved": false,
+    "createdAt": 1781152620834
+  },
+  {
+    "type": "duplicate",
+    "title": "Source title 표기 불일치 검토",
+    "description": "Source 페이지 제목은 `Vehicle-to-Everything Communication in Intelligent Connected Vehicles`인데, index와 overview의 related 링크에는 `Vehicle‑to‑Everything Communication in Intelligent Connected`로 축약 표기가 섞여 있다. 동일 source의 링크 불일치가 누적되면 중복 페이지나 고아 링크를 만들 수 있어 정리 필요성이 높다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf",
+    "affectedPages": [
+      "wiki/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.md",
+      "wiki/index.md",
+      "wiki/overview.md"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-19",
+    "resolved": false,
+    "createdAt": 1781152620834
+  },
+  {
+    "type": "suggestion",
+    "title": "scenario 8 일반화 검증 필요",
+    "description": "현재 핵심 해석인 stability-through-suppression은 scenario 8 단일 사례에 강하게 의존한다. 다른 scenario와 `v.14` 같은 더 강한 penalty 실험에서 같은 패턴이 반복되는지 확인해야 finding의 일반성을 판단할 수 있다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/RESEARCH_SUMMARY_2026-06-11.md",
+    "affectedPages": [
+      "wiki/queries/does-stability-through-suppression-generalize-across-scenarios.md",
+      "wiki/synthesis/stability-through-suppression.md",
+      "wiki/findings/scenario-8-train-d-collapse-improved-pdr.md",
+      "wiki/concepts/route-churn.md"
+    ],
+    "searchQueries": [
+      "AODV route churn suppression packet delivery ratio scenario generalization",
+      "VANET AODV control overhead route discovery suppression performance",
+      "AODV RERR invalidation routing stability threshold policy"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-20",
+    "resolved": false,
+    "createdAt": 1781152860045
+  },
+  {
+    "type": "suggestion",
+    "title": "policy-focused modeling 후속 조사",
+    "description": "threshold pair 회귀보다 policy class prediction이 더 재현성 있는 설계인지가 아직 열려 있다. 후속 source가 확보되면 query 또는 methodology 페이지로 확장할 가치가 있다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/RESEARCH_SUMMARY_2026-06-11.md",
+    "affectedPages": [
+      "wiki/queries/is-policy-focused-modeling-better-than-threshold-regression.md"
+    ],
+    "searchQueries": [
+      "routing policy class prediction vs continuous threshold regression AODV",
+      "supervised policy approximation network routing control stability",
+      "offline teacher policy distillation routing policy classification"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-21",
+    "resolved": false,
+    "createdAt": 1781152860045
+  },
+  {
+    "type": "missing-page",
+    "title": "unseen-state issue 페이지 부재",
+    "description": "현재 위키는 offline teacher coverage 내부에서만 평가된 한계를 여러 페이지에서 암묵적으로 전제하지만, 완전 신규 state 일반화 문제를 독립적으로 정리한 페이지가 없다. 이는 runtime 해석 범위를 제한하는 핵심 방법론적 caveat라서 별도 페이지 가치가 높다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/RESEARCH_SUMMARY_2026-06-11.md",
+    "affectedPages": [
+      "wiki/concepts/offline-teacher-policy-distillation.md",
+      "wiki/methodology/aodv-threshold-policy-learning.md",
+      "wiki/findings/offline-distillation-not-online-optimization.md"
+    ],
+    "searchQueries": [
+      "unseen state generalization offline policy distillation routing",
+      "distribution shift state coverage supervised policy approximation",
+      "train state coverage runtime generalization network routing"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-22",
+    "resolved": true,
+    "createdAt": 1781152860045,
+    "resolvedAction": "auto-resolved"
+  },
+  {
+    "type": "suggestion",
+    "title": "teacher score에 control-plane 항 직접 넣는 설계 조사",
+    "description": "현재 해석은 `routeDiscoveryStarted`, `rreqReceived`, `rrepAllowed`, `rrepBlocked` 같은 control-plane 지표가 runtime 결과를 더 잘 설명할 수 있음을 시사하지만, 실제 score 설계로 검증되지는 않았다. 이 축을 조사하면 threshold accuracy 중심 접근을 runtime mechanism 중심 접근으로 재구성할 수 있다.",
+    "sourcePath": "C:/Users/Choe JongHyeon/Documents/Playground/research-wiki/raw/sources/RESEARCH_SUMMARY_2026-06-11.md",
+    "affectedPages": [
+      "wiki/concepts/control-overhead.md",
+      "wiki/synthesis/stability-through-suppression.md",
+      "wiki/methodology/aodv-threshold-policy-learning.md"
+    ],
+    "searchQueries": [
+      "AODV teacher score control overhead route discovery reward design",
+      "routing policy learning control plane cost RREQ RREP RERR",
+      "offline routing policy distillation reward shaping control overhead"
+    ],
+    "options": [
+      {
+        "label": "Create Page",
+        "action": "Create Page"
+      },
+      {
+        "label": "Skip",
+        "action": "Skip"
+      }
+    ],
+    "id": "review-23",
+    "resolved": false,
+    "createdAt": 1781152860045
+  }
+]

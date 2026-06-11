@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "updatedAt": 1781152860828,
+  "files": {
+    "purpose.md": {
+      "hash": "5245cc83d0fca6d71f8242964f1c3c30",
+      "size": 1524,
+      "mtimeMs": 1781151587492
+    },
+    "raw/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.pdf": {
+      "hash": "0234f25d7c7b033ceb4a9cde7131e7b1",
+      "size": 7017529,
+      "mtimeMs": 1780881508410
+    },
+    "raw/sources/RESEARCH_SUMMARY_2026-06-11.md": {
+      "hash": "23129cecb48174b839d411ddaee483c3",
+      "size": 25242,
+      "mtimeMs": 1781151480289
+    },
+    "raw/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.pdf": {
+      "hash": "86749953292bdaed50379f89f3457544",
+      "size": 1892755,
+      "mtimeMs": 1780892918436
+    },
+    "schema.md": {
+      "hash": "28920973edd22999213eb0864700f80e",
+      "size": 4322,
+      "mtimeMs": 1781151611103
+    },
+    "wiki/concepts/blockchain-based-ips.md": {
+      "hash": "714ab64eb2edc9d3759773371ba40919",
+      "size": 1313,
+      "mtimeMs": 1781152233942
+    },
+    "wiki/concepts/can-ids-taxonomy.md": {
+      "hash": "ec727af82c61858992e5d37b072119cc",
+      "size": 1233,
+      "mtimeMs": 1781152233935
+    },
+    "wiki/concepts/collaborative-ids.md": {
+      "hash": "20bf52986cabd97b1ec99f9d987448e9",
+      "size": 1357,
+      "mtimeMs": 1781152233926
+    },
+    "wiki/concepts/communication-efficiency.md": {
+      "hash": "366bedcab769d45cd4a02c46aa3a8f5e",
+      "size": 921,
+      "mtimeMs": 1781152620806
+    },
+    "wiki/concepts/communication-security.md": {
+      "hash": "f83a55c73966b8df236714c8b4976fe8",
+      "size": 972,
+      "mtimeMs": 1781152620810
+    },
+    "wiki/concepts/control-overhead.md": {
+      "hash": "529c634c4dc1cb2b3f19a75bae0a8511",
+      "size": 1312,
+      "mtimeMs": 1781152859953
+    },
+    "wiki/concepts/dataset-enhancement.md": {
+      "hash": "508616b050dac173445ea9e584f9d85c",
+      "size": 996,
+      "mtimeMs": 1781152620803
+    },
+    "wiki/concepts/during-communication.md": {
+      "hash": "231140b38c0e14b3a3f96616e5a6e1aa",
+      "size": 878,
+      "mtimeMs": 1781152620779
+    },
+    "wiki/concepts/extended-attack-chain.md": {
+      "hash": "11c8704924b85ea31a8200aee9dec0c4",
+      "size": 1208,
+      "mtimeMs": 1781152233949
+    },
+    "wiki/concepts/intrusion-detection-system.md": {
+      "hash": "5c3d6d963a8038823c63e327e9cbde0d",
+      "size": 1277,
+      "mtimeMs": 1781152233915
+    },
+    "wiki/concepts/intrusion-prevention-system.md": {
+      "hash": "89f025c1920ef92ebd5e20da967208ac",
+      "size": 1349,
+      "mtimeMs": 1781152233923
+    },
+    "wiki/concepts/moving-target-defense.md": {
+      "hash": "f030a10d01762ce7b61c5af7fe3b6da3",
+      "size": 1149,
+      "mtimeMs": 1781152233932
+    },
+    "wiki/concepts/multi-view-dataset.md": {
+      "hash": "4c0e868c15be8ad013c8bdc6b7f361df",
+      "size": 949,
+      "mtimeMs": 1781152620796
+    },
+    "wiki/concepts/mutual-authentication-based-ips.md": {
+      "hash": "084d05c852929cd421a637d0ac772332",
+      "size": 1323,
+      "mtimeMs": 1781152233939
+    },
+    "wiki/concepts/offline-teacher-policy-distillation.md": {
+      "hash": "905e4643ffe17fd4ea0a569e4d16f1e9",
+      "size": 1549,
+      "mtimeMs": 1781152859933
+    },
+    "wiki/concepts/over-specialized-solutions.md": {
+      "hash": "b89dde6fe2531faff83428bc826390e7",
+      "size": 890,
+      "mtimeMs": 1781152620818
+    },
+    "wiki/concepts/post-communication.md": {
+      "hash": "820d8395ef567ee3e89c8aeba73da08f",
+      "size": 944,
+      "mtimeMs": 1781152620782
+    },
+    "wiki/concepts/pre-communication.md": {
+      "hash": "156d9dd431a7ecc43e39dd59b70c7fff",
+      "size": 908,
+      "mtimeMs": 1781152620777
+    },
+    "wiki/concepts/real-world-driving-scenarios.md": {
+      "hash": "257c2236c187d7e19dbaf47b6b874a03",
+      "size": 973,
+      "mtimeMs": 1781152620814
+    },
+    "wiki/concepts/route-churn.md": {
+      "hash": "81188120a0f6fcf4296915b41d5f6d37",
+      "size": 1322,
+      "mtimeMs": 1781152859947
+    },
+    "wiki/concepts/scenario-analysis.md": {
+      "hash": "31e9c8f88daf9a93a561dc36f83321b5",
+      "size": 965,
+      "mtimeMs": 1781152620787
+    },
+    "wiki/concepts/single-view-dataset.md": {
+      "hash": "9ab8392d758da952d8239871b244e45a",
+      "size": 854,
+      "mtimeMs": 1781152620793
+    },
+    "wiki/concepts/threshold-collapse.md": {
+      "hash": "e07546260e97e67ab7a0e9ebcc02bec9",
+      "size": 1515,
+      "mtimeMs": 1781152859939
+    },
+    "wiki/concepts/v2x-communication.md": {
+      "hash": "54c2d076ad8d248c710c6b6af14aad53",
+      "size": 1057,
+      "mtimeMs": 1781152620771
+    },
+    "wiki/concepts/v2x-taxonomy.md": {
+      "hash": "aeb1e2e78ac3a9d0de3d163ccabee2a6",
+      "size": 1010,
+      "mtimeMs": 1781152620774
+    },
+    "wiki/concepts/v2x-validation.md": {
+      "hash": "f2670d1d2995a2183e01ad03ead69d3a",
+      "size": 916,
+      "mtimeMs": 1781152620799
+    },
+    "wiki/entities/aodv.md": {
+      "hash": "f4f37276e4edffae6ee05cf567891a2b",
+      "size": 1526,
+      "mtimeMs": 1781152859920
+    },
+    "wiki/entities/automotive-vehicle-ethernet.md": {
+      "hash": "66a5ddb9c8988cb9035e84d3ef1df275",
+      "size": 1294,
+      "mtimeMs": 1781152233883
+    },
+    "wiki/entities/c-v2x.md": {
+      "hash": "ee0a93d99f269446ee4c0f9cf1fdf7b3",
+      "size": 1177,
+      "mtimeMs": 1781152233900
+    },
+    "wiki/entities/can.md": {
+      "hash": "8dc7a86c4b4bf1dbab7036ef9850cfdd",
+      "size": 1762,
+      "mtimeMs": 1781152233875
+    },
+    "wiki/entities/dsrc.md": {
+      "hash": "6cafc06494ea08aa584032eb48f66d48",
+      "size": 1166,
+      "mtimeMs": 1781152233891
+    },
+    "wiki/entities/intelligent-connected-vehicles.md": {
+      "hash": "d39c0da53ccc27987444a98f451cfc11",
+      "size": 1257,
+      "mtimeMs": 1781152620753
+    },
+    "wiki/entities/intelligent-transportation-system.md": {
+      "hash": "0962d658458cbd78673c65053797b5d3",
+      "size": 915,
+      "mtimeMs": 1781152620756
+    },
+    "wiki/entities/internet-of-vehicles.md": {
+      "hash": "88276941346d3cb2889a78ad540dc6da",
+      "size": 845,
+      "mtimeMs": 1781152620765
+    },
+    "wiki/entities/multi-access-edge-computing.md": {
+      "hash": "1e581a75884c178d25c0bde63b55216b",
+      "size": 1002,
+      "mtimeMs": 1781152620762
+    },
+    "wiki/entities/obd-ii.md": {
+      "hash": "eeed2281e0bc839ddf68cf01fbd2ee9c",
+      "size": 1139,
+      "mtimeMs": 1781152233907
+    },
+    "wiki/entities/omnetpp.md": {
+      "hash": "4799edacaf642c89a41735c446762684",
+      "size": 1234,
+      "mtimeMs": 1781152859926
+    },
+    "wiki/entities/opencda.md": {
+      "hash": "396b4a79327c6eb118397ee67f134c40",
+      "size": 837,
+      "mtimeMs": 1781152620768
+    },
+    "wiki/entities/road-side-unit.md": {
+      "hash": "3b2a23723662d285e1be8080f4ed4dfa",
+      "size": 854,
+      "mtimeMs": 1781152620758
+    },
+    "wiki/findings/offline-distillation-not-online-optimization.md": {
+      "hash": "db68908ea52ffa7eccd187b7e225fbca",
+      "size": 1221,
+      "mtimeMs": 1781152859980
+    },
+    "wiki/findings/scenario-8-train-d-collapse-improved-pdr.md": {
+      "hash": "f06b77aa7eb21682f47a4c8b2f937ca2",
+      "size": 1348,
+      "mtimeMs": 1781152859989
+    },
+    "wiki/index.md": {
+      "hash": "586a696b1f07092fd4aea907f3ad0290",
+      "size": 6048,
+      "mtimeMs": 1781152859993
+    },
+    "wiki/log.md": {
+      "hash": "e7e0688e22b0949dba7471af491a5b7a",
+      "size": 2220,
+      "mtimeMs": 1781152860000
+    },
+    "wiki/methodology/aodv-threshold-policy-learning.md": {
+      "hash": "7b8e4fcab11fac4e29064bcd8243ac1f",
+      "size": 1605,
+      "mtimeMs": 1781152859960
+    },
+    "wiki/overview.md": {
+      "hash": "093954a5ea238352a446370f4f86df01",
+      "size": 3410,
+      "mtimeMs": 1781152860005
+    },
+    "wiki/sources/Intrusion_Detection_and_Prevention_for_Intra-_and_Inter-Vehicle_Networks_A_Comprehensive_Survey.md": {
+      "hash": "f160398eaae4c268eb1d053bc4b1f732",
+      "size": 3284,
+      "mtimeMs": 1781152233869
+    },
+    "wiki/sources/RESEARCH_SUMMARY_2026-06-11.md": {
+      "hash": "1f9ac4e561a16613b2fab6341889e2c5",
+      "size": 2788,
+      "mtimeMs": 1781152859913
+    },
+    "wiki/sources/Vehicle‑to‑Everything Communication in Intelligent Connected.md": {
+      "hash": "8caf8c17f5d2801f305277de3ca023b4",
+      "size": 3601,
+      "mtimeMs": 1781152620749
+    },
+    "wiki/synthesis/stability-through-suppression.md": {
+      "hash": "13cba0f58d3c1655bbfbcbee64186709",
+      "size": 1885,
+      "mtimeMs": 1781152859971
+    }
+  }
+}
